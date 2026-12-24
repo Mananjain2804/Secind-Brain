@@ -3,19 +3,22 @@
 
 # API & Web server
 fastapi
+python-multipart
 uvicorn[standard]
 
 # Vector database
 chromadb
 
 # File parsing
-pypdf2
+pypdf
 python-docx
 markdown
+beautifulsoup4
 
 # AI / LLM
 ollama
 httpx
+requests
 
 # Embeddings
 sentence-transformers
@@ -23,6 +26,7 @@ sentence-transformers
 # Clipboard & system tray
 pyperclip
 pystray
+pywebview
 Pillow
 
 # Utilities
